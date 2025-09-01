@@ -1,0 +1,46 @@
+#clockContainers {
+  position: relative;
+  margin: auto;
+  padding: auto;
+  background-color: blue;
+  height: 40vw;
+  width: 40vw;
+  background: url(clock.png) no-repeat;
+  background-size: 100%;
+
+}
+
+#hours,
+#mints,
+#second {
+  position: absolute;
+  background-color: black;
+  border-radius: 10px;
+  transform-origin: bottom;
+}
+
+#hours {
+  height: 25%;
+  width: 1.7%;
+  top: 25%;
+  left: 49%;
+   
+}
+
+#mints {
+  height: 30%;
+  width: 1.4%;
+  top: 20%;
+  left: 49%;
+  
+
+}
+
+#second {
+  height: 35%;
+  width: 1%;
+  top: 15%;
+  left: 49.4%;
+  
+
+}
